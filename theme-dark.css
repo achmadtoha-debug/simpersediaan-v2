@@ -1,0 +1,5765 @@
+
+/* =====================================
+   SIMPERSEDIAAN
+   DARK MODERN INVENTORY DESIGN
+   PELAJARAN UI.01
+   ===================================== */
+
+
+/* 01. DESIGN SYSTEM */
+
+:root {
+
+    --dark-background: #131b24;
+    --dark-surface: #1b2933;
+    --dark-elevated: #23323d;
+    --dark-border: #2e414b;
+
+    --primary: #35d57c;
+    --primary-hover: #28b968;
+
+    --accent-lime: #b7eb52;
+    --accent-yellow: #f5db48;
+    --accent-red: #f05283;
+    --accent-blue: #60a5fa;
+
+    --text-primary: #f8fafc;
+    --text-secondary: #9aadb8;
+
+    --radius-small: 6px;
+    --radius-medium: 10px;
+    --radius-large: 16px;
+
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+
+}
+
+
+/* 02. BACKGROUND UTAMA */
+
+body {
+
+    margin: 0;
+    padding: 24px 32px;
+
+    background-color: var(--dark-background);
+
+    color: var(--text-primary);
+
+    font-family: var(--font-body);
+
+    font-size: 14px;
+
+    min-height: 100vh;
+
+}
+
+
+/* 03. HEADER APLIKASI */
+
+.app-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 16px;
+
+    padding: 12px 0 24px;
+
+    border-bottom: 1px solid var(--dark-border);
+
+    margin-bottom: 20px;
+
+}
+
+
+.app-brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+.brand-icon {
+
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: var(--primary);
+
+    color: var(--dark-background);
+
+    border-radius: 12px;
+
+    font-family: var(--font-heading);
+
+    font-size: 26px;
+
+    font-weight: 800;
+
+}
+
+
+.app-brand h1 {
+
+    margin: 0;
+
+    padding: 0;
+
+    background: transparent;
+
+    color: var(--text-primary);
+
+    font-size: 24px;
+
+    text-align: left;
+
+    letter-spacing: -1px;
+
+}
+
+
+.app-brand h1 span {
+
+    color: var(--primary);
+
+}
+
+
+.app-brand p {
+
+    margin: 3px 0 0;
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+
+    letter-spacing: 0.6px;
+
+}
+
+
+.app-info {
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+}
+
+
+/* 04. LAYOUT UTAMA */
+
+.layout {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 24px;
+
+    width: 100%;
+
+}
+
+
+.sidebar {
+
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 0;
+
+}
+
+
+.sidebar > h2 {
+
+    display: none;
+
+}
+
+
+/* 05. NAVIGASI HORIZONTAL */
+
+.sidebar .menu-navigasi {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    width: 100%;
+
+    max-width: 100%;
+
+    overflow-x: auto;
+
+    padding: 5px 0 12px;
+
+    margin: 0;
+
+}
+
+
+.sidebar .menu-navigasi li {
+
+    flex-shrink: 0;
+
+    margin: 0;
+
+    padding: 0;
+
+    background-color: var(--dark-surface);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 30px;
+
+    transform: none;
+
+}
+
+
+.sidebar .menu-navigasi button {
+
+    width: auto;
+
+    padding: 10px 16px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    color: var(--text-secondary);
+
+    background-color: transparent;
+
+    white-space: nowrap;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    transition: 0.2s ease;
+
+}
+
+
+.sidebar .menu-navigasi li:hover {
+
+    transform: none;
+
+    background-color: var(--dark-elevated);
+
+}
+
+
+.sidebar .menu-navigasi button:hover {
+
+    background-color: var(--dark-elevated);
+
+    color: var(--text-primary);
+
+}
+
+
+.sidebar .menu-navigasi li.menu-aktif {
+
+    background-color: var(--dark-elevated);
+
+    border-color: var(--primary);
+
+}
+
+
+.sidebar .menu-navigasi li.menu-aktif button {
+
+    color: var(--primary);
+
+    background-color: transparent;
+
+    border: none;
+
+    font-weight: 600;
+
+}
+
+
+.sidebar .menu-navigasi button:focus-visible {
+
+    outline: 2px solid var(--primary);
+
+    outline-offset: -3px;
+
+}
+
+
+/* 06. AREA KONTEN */
+
+.konten {
+
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 0;
+
+    background-color: transparent;
+
+    border-radius: 0;
+
+}
+
+
+.halaman {
+
+    width: 100%;
+
+    min-width: 0;
+
+}
+
+
+.halaman[hidden] {
+
+    display: none !important;
+
+}
+
+
+/* 07. DASHBOARD */
+
+#halaman-dashboard {
+
+    color-scheme: dark;
+
+}
+
+
+#halaman-dashboard h2 {
+
+    color: var(--text-primary);
+
+    font-family: var(--font-heading);
+
+    font-size: 26px;
+
+    margin-top: 0;
+
+}
+
+
+#halaman-dashboard > p {
+
+    color: var(--text-secondary);
+
+    font-size: 13px;
+
+}
+
+
+/* 08. PILIHAN PERIODE */
+
+#halaman-dashboard .periode {
+
+    gap: 15px;
+
+    margin: 24px 0;
+
+}
+
+
+#halaman-dashboard .pilihan-periode label {
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+}
+
+
+#halaman-dashboard .pilihan-periode select {
+
+    background-color: var(--dark-surface);
+
+    color: var(--text-primary);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: var(--radius-medium);
+
+    padding: 10px 15px;
+
+    font-size: 13px;
+
+}
+
+
+/* 09. KARTU STATISTIK */
+
+#halaman-dashboard .kartu-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 16px;
+
+}
+
+
+#halaman-dashboard .kartu {
+
+    background-color: var(--dark-surface);
+
+    border: 1px solid var(--dark-border);
+
+    border-left: 3px solid var(--primary);
+
+    border-radius: var(--radius-large);
+
+    padding: 24px;
+
+    min-height: 130px;
+
+    transition: 0.2s ease;
+
+}
+
+
+#halaman-dashboard .kartu:hover {
+
+    background-color: var(--dark-elevated);
+
+    transform: translateY(-3px);
+
+}
+
+
+#halaman-dashboard .kartu h3 {
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.4px;
+
+}
+
+
+#halaman-dashboard .kartu p {
+
+    color: var(--text-primary);
+
+    font-family: var(--font-heading);
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    margin: 18px 0 0;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+#halaman-dashboard .kartu:nth-child(2) {
+
+    border-left-color: var(--accent-lime);
+
+}
+
+
+#halaman-dashboard .kartu:nth-child(3) {
+
+    border-left-color: var(--accent-yellow);
+
+}
+
+
+#halaman-dashboard .kartu:nth-child(4) {
+
+    border-left-color: var(--accent-blue);
+
+}
+
+
+/* 10. TABEL DASHBOARD */
+
+#halaman-dashboard .tabel-persediaan {
+
+    background-color: var(--dark-surface);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: var(--radius-large);
+
+    padding: 20px;
+
+    margin-top: 24px;
+
+    overflow-x: auto;
+
+}
+
+
+#halaman-dashboard .tabel-persediaan h2 {
+
+    font-size: 18px;
+
+}
+
+
+#halaman-dashboard .tabel-persediaan table {
+
+    width: 100%;
+
+    min-width: 650px;
+
+    border-collapse: collapse;
+
+    font-size: 13px;
+
+}
+
+
+#halaman-dashboard .tabel-persediaan th {
+
+    padding: 14px;
+
+    background-color: var(--dark-elevated);
+
+    color: var(--text-secondary);
+
+    border-bottom: 1px solid var(--dark-border);
+
+}
+
+
+#halaman-dashboard .tabel-persediaan td {
+
+    padding: 14px;
+
+    color: var(--text-primary);
+
+    border-bottom: 1px solid var(--dark-border);
+
+}
+
+
+#halaman-dashboard tbody tr:nth-child(even) {
+
+    background-color: var(--dark-elevated);
+
+}
+
+
+#halaman-dashboard tbody tr:hover {
+
+    background-color: #2c404b;
+
+}
+
+
+#halaman-dashboard .tabel-persediaan p {
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+}
+
+
+/* 11. HALAMAN LAIN
+   Dipertahankan terang untuk sementara */
+
+.konten > .halaman:not(#halaman-dashboard) {
+
+    background-color: #ffffff;
+
+    color: #334155;
+
+    padding: 24px;
+
+    border-radius: var(--radius-large);
+
+    color-scheme: light;
+
+}
+
+
+/* 12. FOOTER */
+
+body > hr {
+
+    background-color: var(--dark-border);
+
+}
+
+
+body > p {
+
+    text-align: center;
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+}
+
+
+/* 13. RESPONSIVE DESIGN */
+
+@media (max-width: 1200px) {
+
+    #halaman-dashboard .kartu-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    body {
+
+        padding: 15px;
+
+    }
+
+    .app-brand h1 {
+
+        font-size: 20px;
+
+    }
+
+    #halaman-dashboard .kartu-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    #halaman-dashboard .kartu {
+
+        padding: 20px;
+
+    }
+
+    .konten > .halaman:not(#halaman-dashboard) {
+
+        padding: 12px;
+
+    }
+
+}
+
+/* =====================================
+   UI.03 & UI.04
+   MODERN DASHBOARD DAN DONUT CHART
+   ===================================== */
+
+
+/* Panel utama grafik */
+
+.panel-grafik-spj {
+
+    background-color: var(--dark-surface);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 16px;
+
+    padding: 28px;
+
+    margin: 24px 0;
+
+    box-sizing: border-box;
+
+}
+
+
+/* Header panel grafik */
+
+.grafik-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.grafik-header h3 {
+
+    margin: 0;
+
+    font-family: var(--font-heading);
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    color: var(--text-primary);
+
+}
+
+
+.grafik-header p {
+
+    margin: 8px 0 0;
+
+    font-size: 12px;
+
+    color: var(--text-secondary);
+
+}
+
+
+.grafik-label {
+
+    background-color: var(--dark-elevated);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 20px;
+
+    padding: 8px 14px;
+
+    color: var(--primary);
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+/* Susunan grafik dan indikator */
+
+.grafik-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) minmax(0, 1.2fr);
+
+    align-items: center;
+
+    gap: 40px;
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+}
+
+
+/* Wadah donut chart */
+
+.donut-wrapper {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 15px;
+
+}
+
+
+/* Lingkaran grafik */
+
+.donut-spj {
+
+    width: 270px;
+
+    max-width: 100%;
+
+    aspect-ratio: 1 / 1;
+
+    border-radius: 50%;
+
+    background: #2e414b;
+
+    display: grid;
+
+    place-items: center;
+
+}
+
+
+/* Bagian tengah donut chart */
+
+.donut-tengah {
+
+    width: 77%;
+
+    aspect-ratio: 1 / 1;
+
+    background-color: var(--dark-surface);
+
+    border-radius: 50%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 5px;
+
+}
+
+
+/* Persentase di tengah grafik */
+
+#persen-spj {
+
+    color: var(--text-primary);
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(26px, 4vw, 45px);
+
+    font-weight: 800;
+
+}
+
+
+/* Label tengah grafik */
+
+.donut-tengah span {
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* Wadah indikator statistik */
+
+.statistik-spj {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    min-width: 0;
+
+}
+
+
+/* Setiap indikator */
+
+.indikator-spj {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+}
+
+
+.indikator-spj > span {
+
+    font-size: 11px;
+
+    font-weight: 500;
+
+    letter-spacing: 0.5px;
+
+    color: var(--text-secondary);
+
+}
+
+
+.indikator-spj strong {
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: var(--text-primary);
+
+}
+
+
+/* Background progress bar */
+
+.progress-spj {
+
+    width: 100%;
+
+    height: 9px;
+
+    background-color: var(--dark-elevated);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+}
+
+
+/* Isi progress bar */
+
+.progress-isi {
+
+    width: 0%;
+
+    height: 100%;
+
+    border-radius: 20px;
+
+    transition: width 0.4s ease;
+
+}
+
+
+/* Warna indikator */
+
+.progress-isi.hijau {
+
+    background-color: #35d57c;
+
+}
+
+
+.progress-isi.kuning {
+
+    background-color: #f5db48;
+
+}
+
+
+.progress-isi.merah {
+
+    background-color: #f05283;
+
+}
+
+
+.progress-isi.abu {
+
+    background-color: #64748b;
+
+}
+
+
+/* Footer grafik */
+
+.grafik-footer {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    border-top: 1px solid var(--dark-border);
+
+    padding-top: 20px;
+
+    margin-top: 25px;
+
+}
+
+
+.grafik-footer span {
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+}
+
+
+#jumlah-dokumen-spj {
+
+    font-family: var(--font-heading);
+
+    color: var(--text-primary);
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+}
+
+
+#catatan-grafik-spj,
+.catatan-simulasi-dashboard {
+
+    font-size: 12px;
+
+    color: var(--text-secondary);
+
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .grafik-layout {
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+
+    }
+
+    .panel-grafik-spj {
+
+        padding: 20px;
+
+    }
+
+    .donut-spj {
+
+        width: 230px;
+
+    }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .progress-isi {
+
+        transition: none;
+
+    }
+
+}
+
+/* =====================================
+   UI.05
+   DYNAMIC STATISTICS CARDS
+   ===================================== */
+
+
+#halaman-dashboard .kartu {
+
+    position: relative;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    min-height: 190px;
+
+    padding: 24px;
+
+}
+
+
+/* Wadah ikon statistik */
+
+.ikon-statistik {
+
+    width: 46px;
+
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background-color: var(--dark-elevated);
+
+}
+
+
+/* Ukuran ikon SVG */
+
+.ikon-statistik svg {
+
+    width: 24px;
+
+    height: 24px;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+
+}
+
+
+/* Warna ikon */
+
+.ikon-hijau {
+
+    color: #35d57c;
+
+    background-color: rgba(53, 213, 124, 0.12);
+
+}
+
+
+.ikon-lime {
+
+    color: #b7eb52;
+
+    background-color: rgba(183, 235, 82, 0.12);
+
+}
+
+
+.ikon-kuning {
+
+    color: #f5db48;
+
+    background-color: rgba(245, 219, 72, 0.12);
+
+}
+
+
+.ikon-biru {
+
+    color: #60a5fa;
+
+    background-color: rgba(96, 165, 250, 0.12);
+
+}
+
+
+/* Judul kartu statistik */
+
+#halaman-dashboard .kartu h3 {
+
+    margin: 0;
+
+    font-size: 11px;
+
+    font-weight: 500;
+
+    letter-spacing: 0.5px;
+
+    color: var(--text-secondary);
+
+}
+
+
+/* Angka statistik */
+
+#halaman-dashboard .kartu p {
+
+    margin: 0;
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(20px, 2vw, 28px);
+
+    font-weight: 800;
+
+    line-height: 1.4;
+
+    color: var(--text-primary);
+
+    font-variant-numeric: tabular-nums;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* Keterangan kartu */
+
+#halaman-dashboard .kartu small {
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+
+    margin-top: auto;
+
+}
+
+
+/* Warna khusus SPJ sesuai */
+
+#halaman-dashboard #stat-spj-sesuai {
+
+    color: var(--primary);
+
+}
+
+
+/* Efek hover */
+
+#halaman-dashboard .kartu:hover {
+
+    border-color: var(--primary);
+
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+
+}
+
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+
+    #halaman-dashboard .kartu {
+
+        min-height: 170px;
+
+        padding: 18px;
+
+    }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    #halaman-dashboard .kartu {
+
+        transition: none;
+
+    }
+
+    #halaman-dashboard .kartu:hover {
+
+        transform: none;
+
+    }
+
+}
+
+/* =====================================
+   UI.06
+   MONTHLY SPENDING BAR CHART
+   ===================================== */
+
+
+/* Panel utama */
+
+.panel-belanja-bulanan {
+
+    background-color: var(--dark-surface);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 16px;
+
+    padding: 28px;
+
+    margin: 24px 0;
+
+    box-sizing: border-box;
+
+}
+
+
+/* Total belanja tahunan */
+
+.total-belanja-tahunan {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.total-belanja-tahunan span {
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+#total-belanja-tahunan {
+
+    color: var(--text-primary);
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(22px, 3vw, 32px);
+
+    font-weight: 800;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* Scroll grafik */
+
+.grafik-belanja-scroll {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+}
+
+
+/* Area grafik */
+
+.grafik-belanja-area {
+
+    display: grid;
+
+    grid-template-columns: 80px minmax(0, 1fr);
+
+    gap: 12px;
+
+    min-width: 720px;
+
+    padding: 10px 0;
+
+}
+
+
+/* Skala nominal */
+
+.skala-grafik-belanja {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    height: 230px;
+
+    text-align: right;
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+/* Wadah 12 batang grafik */
+
+.batang-belanja-bulanan {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(12, minmax(0, 1fr));
+
+    gap: 12px;
+
+}
+
+
+/* Tombol setiap bulan */
+
+.batang-bulan {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 0;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    font-family: var(--font-body);
+
+    color: var(--text-secondary);
+
+}
+
+
+/* Background batang */
+
+.batang-track {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 52px;
+
+    height: 230px;
+
+    background-color: var(--dark-elevated);
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+}
+
+
+/* Isi batang grafik */
+
+.batang-isi {
+
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 0;
+
+    height: var(--tinggi, 0%);
+
+    background: linear-gradient(
+
+        to top,
+
+        #159957,
+
+        #35d57c
+
+    );
+
+    border-radius: 8px 8px 0 0;
+
+    transition: height 0.4s ease;
+
+}
+
+
+/* Nama bulan */
+
+.batang-nama {
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+}
+
+
+/* Bulan yang dipilih */
+
+.batang-bulan.aktif .batang-track {
+
+    outline: 1px solid var(--primary);
+
+    outline-offset: 2px;
+
+}
+
+
+.batang-bulan.aktif .batang-nama {
+
+    color: var(--primary);
+
+    font-weight: 700;
+
+}
+
+
+.batang-bulan:hover .batang-track {
+
+    background-color: #344852;
+
+}
+
+
+.batang-bulan:focus-visible {
+
+    outline: 2px solid var(--primary);
+
+    outline-offset: 4px;
+
+    border-radius: 8px;
+
+}
+
+
+/* Panel rincian bulan */
+
+.rincian-grafik-belanja {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-top: 25px;
+
+    padding: 20px;
+
+    background-color: var(--dark-elevated);
+
+    border-radius: 12px;
+
+}
+
+
+.rincian-grafik-belanja > div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+
+#nama-bulan-grafik {
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+}
+
+
+#nominal-bulan-grafik {
+
+    color: var(--primary);
+
+    font-family: var(--font-heading);
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+#jumlah-transaksi-bulan {
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+}
+
+
+#catatan-grafik-belanja {
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+
+    margin-top: 20px;
+
+}
+
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+
+    .panel-belanja-bulanan {
+
+        padding: 18px;
+
+    }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .batang-isi {
+
+        transition: none;
+
+    }
+
+}
+
+/* =====================================
+   UI.07
+   RECENT TRANSACTIONS & DASHBOARD LAYOUT
+   ===================================== */
+
+
+/* 01. Layout dua panel */
+
+.dashboard-panel-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.5fr)
+        minmax(0, 1fr);
+
+    gap: 20px;
+
+    align-items: stretch;
+
+    margin: 24px 0;
+
+}
+
+
+/* 02. Penyesuaian panel donut chart */
+
+.dashboard-panel-grid .panel-grafik-spj {
+
+    margin: 0;
+
+    min-width: 0;
+
+    padding: 24px;
+
+}
+
+
+.dashboard-panel-grid .grafik-layout {
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    gap: 24px;
+
+}
+
+
+.dashboard-panel-grid .donut-wrapper {
+
+    padding: 5px;
+
+}
+
+
+.dashboard-panel-grid .donut-spj {
+
+    width: 240px;
+
+}
+
+
+/* 03. Panel transaksi terbaru */
+
+.panel-transaksi-terbaru {
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+    background-color: var(--dark-surface);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 16px;
+
+    padding: 24px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* 04. Daftar transaksi */
+
+.daftar-transaksi-terbaru {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    flex: 1;
+
+}
+
+
+/* 05. Setiap kartu transaksi */
+
+.item-transaksi-terbaru {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 14px;
+
+    background-color: var(--dark-elevated);
+
+    border: 1px solid transparent;
+
+    border-radius: 10px;
+
+    transition: 0.2s ease;
+
+}
+
+
+.item-transaksi-terbaru:hover {
+
+    border-color: var(--primary);
+
+    background-color: #293d47;
+
+}
+
+
+/* 06. Wadah ikon barang */
+
+.ikon-transaksi-terbaru {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 42px;
+
+    height: 42px;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    color: var(--primary);
+
+    background-color:
+        rgba(53, 213, 124, 0.12);
+
+}
+
+
+.ikon-transaksi-terbaru svg {
+
+    width: 22px;
+
+    height: 22px;
+
+}
+
+
+/* 07. Informasi transaksi */
+
+.detail-transaksi-terbaru {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+    flex: 1;
+
+    min-width: 0;
+
+}
+
+
+.detail-transaksi-terbaru strong {
+
+    color: var(--text-primary);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+.detail-transaksi-terbaru span {
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* 08. Nominal transaksi */
+
+.nominal-transaksi-terbaru {
+
+    color: var(--text-primary);
+
+    font-family: var(--font-heading);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-align: right;
+
+    white-space: nowrap;
+
+}
+
+
+/* 09. Footer panel */
+
+.footer-transaksi-terbaru {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    border-top: 1px solid var(--dark-border);
+
+    margin-top: 20px;
+
+    padding-top: 18px;
+
+}
+
+
+#info-transaksi-terbaru {
+
+    font-size: 11px;
+
+    color: var(--text-secondary);
+
+}
+
+
+/* 10. Tombol lihat semua */
+
+#lihat-semua-transaksi {
+
+    color: var(--primary);
+
+    background-color: transparent;
+
+    border: 1px solid var(--primary);
+
+    border-radius: 8px;
+
+    padding: 9px 14px;
+
+    font-family: var(--font-body);
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+
+#lihat-semua-transaksi:hover {
+
+    background-color: var(--primary);
+
+    color: var(--dark-background);
+
+}
+
+
+#lihat-semua-transaksi:focus-visible {
+
+    outline: 2px solid var(--primary);
+
+    outline-offset: 3px;
+
+}
+
+
+/* 11. Kondisi data kosong */
+
+.transaksi-terbaru-kosong {
+
+    text-align: center;
+
+    padding: 35px 15px;
+
+    color: var(--text-secondary);
+
+    font-size: 13px;
+
+}
+
+
+/* 12. Responsive design */
+
+@media (max-width: 1250px) {
+
+    .dashboard-panel-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .dashboard-panel-grid .grafik-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .panel-transaksi-terbaru,
+
+    .dashboard-panel-grid .panel-grafik-spj {
+
+        padding: 18px;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .item-transaksi-terbaru {
+
+        flex-wrap: wrap;
+
+    }
+
+    .nominal-transaksi-terbaru {
+
+        width: 100%;
+
+        text-align: right;
+
+    }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .item-transaksi-terbaru {
+
+        transition: none;
+
+    }
+
+}
+
+/* =====================================
+   UI.08A
+   MODERN FORMS & TABLES
+   DARK THEME LAPORAN BELANJA
+   ===================================== */
+
+
+/* 01. HALAMAN LAPORAN BELANJA */
+
+.konten > #halaman-belanja.halaman {
+
+    background-color: transparent;
+    color: var(--text-primary);
+
+    padding: 0;
+
+    color-scheme: dark;
+
+}
+
+
+/* 02. JUDUL DAN SUBJUDUL */
+
+#halaman-belanja
+:is(h2, h3, h4):not(.laporan-belanja *) {
+
+    color: var(--text-primary);
+
+    font-family: var(--font-heading);
+
+    font-weight: 700;
+
+}
+
+
+/* 03. PANEL UTAMA */
+
+#halaman-belanja .form-persediaan,
+
+#halaman-belanja .tabel-persediaan,
+
+#halaman-belanja .ringkasan-dokumen,
+
+#halaman-belanja .rekonsiliasi,
+
+#halaman-belanja .rekonsiliasi-belanja,
+
+#halaman-belanja .filter-belanja {
+
+    background-color: var(--dark-surface);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 16px;
+
+    padding: 24px;
+
+    margin-bottom: 24px;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+/* 04. FORMULIR PENERIMAAN BARANG */
+
+#halaman-belanja .form-grid {
+
+    gap: 20px;
+
+}
+
+
+#halaman-belanja .form-group {
+
+    min-width: 0;
+
+}
+
+
+#halaman-belanja label {
+
+    color: var(--text-secondary);
+
+    font-family: var(--font-body);
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+}
+
+
+/* 05. INPUT, SELECT DAN TEXTAREA */
+
+#halaman-belanja input,
+
+#halaman-belanja select,
+
+#halaman-belanja textarea {
+
+    background-color: var(--dark-background);
+
+    color: var(--text-primary);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 9px;
+
+    font-family: var(--font-body);
+
+    font-size: 13px;
+
+    padding: 13px 15px;
+
+    max-width: 100%;
+
+    box-sizing: border-box;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+
+}
+
+
+/* Placeholder input */
+
+#halaman-belanja input::placeholder,
+
+#halaman-belanja textarea::placeholder {
+
+    color: var(--text-secondary);
+
+    opacity: 0.75;
+
+}
+
+
+/* Efek input ketika dipilih */
+
+#halaman-belanja input:focus,
+
+#halaman-belanja select:focus,
+
+#halaman-belanja textarea:focus {
+
+    outline: none;
+
+    border-color: var(--primary);
+
+    box-shadow: 0 0 0 3px
+        rgba(53, 213, 124, 0.12);
+
+}
+
+
+/* Pilihan dropdown */
+
+#halaman-belanja select option {
+
+    background-color: var(--dark-surface);
+
+    color: var(--text-primary);
+
+}
+
+
+/* Input yang dinonaktifkan */
+
+#halaman-belanja input:disabled {
+
+    opacity: 0.55;
+
+    cursor: not-allowed;
+
+}
+
+
+/* 06. JUMLAH HARGA OTOMATIS */
+
+#halaman-belanja #total {
+
+    background-color: var(--dark-elevated);
+
+    color: var(--primary);
+
+    font-family: var(--font-heading);
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    border-color: var(--dark-border);
+
+}
+
+
+/* 07. TOMBOL SIMPAN */
+
+#halaman-belanja .tombol-simpan {
+
+    background-color: var(--primary);
+
+    color: var(--dark-background);
+
+    border: 1px solid var(--primary);
+
+    border-radius: 9px;
+
+    font-family: var(--font-body);
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    padding: 12px 24px;
+
+    cursor: pointer;
+
+}
+
+
+#halaman-belanja .tombol-simpan:hover {
+
+    background-color: var(--primary-hover);
+
+    border-color: var(--primary-hover);
+
+}
+
+
+/* 08. TOMBOL RESET */
+
+#halaman-belanja .tombol-reset,
+
+#halaman-belanja #reset-filter-belanja {
+
+    background-color: var(--dark-elevated);
+
+    color: var(--text-primary);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 9px;
+
+    padding: 12px 20px;
+
+    font-family: var(--font-body);
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+}
+
+
+#halaman-belanja .tombol-reset:hover,
+
+#halaman-belanja #reset-filter-belanja:hover {
+
+    background-color: #344852;
+
+}
+
+
+/* 09. PANEL PENCARIAN */
+
+#halaman-belanja .informasi-filter {
+
+    background-color: var(--dark-elevated);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 9px;
+
+}
+
+
+#halaman-belanja .informasi-filter p {
+
+    color: var(--text-secondary);
+
+}
+
+
+#halaman-belanja #total-hasil-filter {
+
+    color: var(--primary);
+
+    font-weight: 700;
+
+}
+
+
+/* 10. TABEL DATA BELANJA
+   Pratinjau laporan tidak ikut diubah */
+
+#halaman-belanja
+table:not(.laporan-belanja table) {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background-color: var(--dark-surface);
+
+    font-size: 12px;
+
+}
+
+
+#halaman-belanja
+table:not(.laporan-belanja table) th {
+
+    background-color: var(--dark-elevated);
+
+    color: var(--text-secondary);
+
+    border-color: var(--dark-border);
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    padding: 14px 12px;
+
+    vertical-align: middle;
+
+}
+
+
+#halaman-belanja
+table:not(.laporan-belanja table) td {
+
+    color: var(--text-primary);
+
+    border-color: var(--dark-border);
+
+    padding: 14px 12px;
+
+    vertical-align: middle;
+
+}
+
+
+/* Warna baris bergantian */
+
+#halaman-belanja
+table:not(.laporan-belanja table)
+tbody tr {
+
+    background-color: var(--dark-surface);
+
+}
+
+
+#halaman-belanja
+table:not(.laporan-belanja table)
+tbody tr:nth-child(even) {
+
+    background-color: var(--dark-elevated);
+
+}
+
+
+/* Efek hover pada tabel */
+
+#halaman-belanja
+table:not(.laporan-belanja table)
+tbody tr:hover {
+
+    background-color: #293d47;
+
+}
+
+
+/* Mempertahankan fungsi pencarian */
+
+#daftar-penerimaan tr[hidden] {
+
+    display: none !important;
+
+}
+
+
+/* 11. TOTAL BELANJA */
+
+#halaman-belanja
+table:not(.laporan-belanja table)
+tfoot td {
+
+    background-color: var(--dark-elevated);
+
+    color: var(--primary);
+
+    font-weight: 700;
+
+    border-top: 2px solid var(--dark-border);
+
+}
+
+
+#halaman-belanja #total-belanja {
+
+    color: var(--primary);
+
+    white-space: nowrap;
+
+    text-align: right;
+
+}
+
+
+/* 12. TOMBOL EDIT */
+
+#halaman-belanja .tombol-edit {
+
+    color: #60a5fa;
+
+    background-color:
+        rgba(96, 165, 250, 0.12);
+
+    border: 1px solid
+        rgba(96, 165, 250, 0.35);
+
+    border-radius: 7px;
+
+    padding: 8px 14px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+
+#halaman-belanja .tombol-edit:hover {
+
+    background-color: #60a5fa;
+
+    color: var(--dark-background);
+
+}
+
+
+/* 13. TOMBOL HAPUS */
+
+#halaman-belanja .tombol-hapus {
+
+    color: #f05283;
+
+    background-color:
+        rgba(240, 82, 131, 0.12);
+
+    border: 1px solid
+        rgba(240, 82, 131, 0.35);
+
+    border-radius: 7px;
+
+    padding: 8px 14px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+
+#halaman-belanja .tombol-hapus:hover {
+
+    background-color: #f05283;
+
+    color: var(--dark-background);
+
+}
+
+
+/* Jarak tombol aksi */
+
+#daftar-penerimaan .tombol-edit,
+
+#daftar-penerimaan .tombol-hapus {
+
+    margin: 3px;
+
+}
+
+
+/* 14. NOMINAL SPJ PER DOKUMEN */
+
+#halaman-belanja .input-spj-dokumen {
+
+    background-color: var(--dark-background);
+
+    color: var(--text-primary);
+
+    text-align: right;
+
+    font-weight: 600;
+
+    border: 1px solid var(--dark-border);
+
+}
+
+
+/* 15. STATUS VALIDASI SPJ */
+
+#halaman-belanja
+.ringkasan-dokumen td.status-sesuai {
+
+    background-color:
+        rgba(53, 213, 124, 0.12);
+
+    color: #35d57c;
+
+    font-weight: 600;
+
+}
+
+
+#halaman-belanja
+.ringkasan-dokumen td.status-selisih {
+
+    background-color:
+        rgba(240, 82, 131, 0.12);
+
+    color: #f05283;
+
+    font-weight: 600;
+
+}
+
+
+#halaman-belanja
+.ringkasan-dokumen td.status-netral {
+
+    background-color: var(--dark-elevated);
+
+    color: var(--text-secondary);
+
+}
+
+
+/* 16. REKONSILIASI BELANJA */
+
+#halaman-belanja #selisih-belanja {
+
+    color: var(--primary);
+
+    font-family: var(--font-heading);
+
+    font-size: 28px;
+
+    font-weight: 800;
+
+}
+
+
+#halaman-belanja #status-belanja {
+
+    display: inline-block;
+
+    background-color: #f1f5f9;
+
+    border-radius: 6px;
+
+    padding: 6px 10px;
+
+    font-weight: 600;
+
+}
+
+
+/* Wadah informasi rekonsiliasi */
+
+#halaman-belanja
+:is(.rekonsiliasi, .rekonsiliasi-belanja)
+div:has(> #selisih-belanja),
+
+#halaman-belanja
+:is(.rekonsiliasi, .rekonsiliasi-belanja)
+div:has(> #status-belanja) {
+
+    background-color: var(--dark-elevated);
+
+    color: var(--text-primary);
+
+    border-color: var(--primary);
+
+}
+
+
+/* 17. KETERANGAN PANEL */
+
+#halaman-belanja
+:is(.ringkasan-dokumen, .filter-belanja)
+p {
+
+    color: var(--text-secondary);
+
+}
+
+
+/* 18. PRATINJAU LAPORAN
+   Tetap terang untuk dokumen resmi */
+
+#halaman-belanja .laporan-belanja {
+
+    background-color: #ffffff;
+
+    color: #334155;
+
+    color-scheme: light;
+
+    border-radius: 12px;
+
+}
+
+
+/* 19. SCROLL HORIZONTAL TABEL */
+
+#halaman-belanja .tabel-persediaan,
+
+#halaman-belanja .ringkasan-dokumen {
+
+    overflow-x: auto;
+
+}
+
+
+#halaman-belanja {
+
+    scrollbar-color: #344852 #131b24;
+
+    scrollbar-width: thin;
+
+}
+
+
+/* 20. FOKUS NAVIGASI KEYBOARD */
+
+#halaman-belanja button:focus-visible {
+
+    outline: 2px solid var(--primary);
+
+    outline-offset: 3px;
+
+}
+
+
+/* 21. RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    #halaman-belanja .form-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    #halaman-belanja .form-persediaan,
+
+    #halaman-belanja .tabel-persediaan,
+
+    #halaman-belanja .ringkasan-dokumen,
+
+    #halaman-belanja .rekonsiliasi,
+
+    #halaman-belanja .rekonsiliasi-belanja,
+
+    #halaman-belanja .filter-belanja {
+
+        padding: 16px;
+
+    }
+
+}
+
+
+/* 22. AKSESIBILITAS ANIMASI */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #halaman-belanja input,
+
+    #halaman-belanja select,
+
+    #halaman-belanja textarea,
+
+    #halaman-belanja button {
+
+        transition: none;
+
+    }
+
+}
+
+/* =====================================
+   UI.08B
+   MODERN FORM LAYOUT
+   ===================================== */
+
+
+/* 01. FORMULIR UTAMA */
+
+#halaman-belanja .form-modern-belanja {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 24px;
+
+    margin-top: 30px;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* 02. KELOMPOK FORMULIR */
+
+#halaman-belanja .bagian-form-belanja {
+
+    background-color: var(--dark-surface);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 14px;
+
+    padding: 24px;
+
+    margin: 0;
+
+    min-width: 0;
+
+}
+
+
+/* 03. JUDUL KELOMPOK */
+
+#halaman-belanja .bagian-form-belanja legend {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 0 12px;
+
+    color: var(--text-primary);
+
+    font-family: var(--font-heading);
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    max-width: 100%;
+
+}
+
+
+/* 04. NOMOR BAGIAN */
+
+.nomor-bagian-form {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 36px;
+
+    height: 36px;
+
+    flex-shrink: 0;
+
+    background-color:
+        rgba(53, 213, 124, 0.12);
+
+    color: var(--primary);
+
+    border-radius: 10px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+}
+
+
+/* 05. DESKRIPSI BAGIAN */
+
+#halaman-belanja .deskripsi-bagian-form {
+
+    margin: 5px 0 24px;
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+}
+
+
+/* 06. GRID INFORMASI DOKUMEN */
+
+#halaman-belanja .grid-dokumen-belanja {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+
+}
+
+
+/* 07. GRID RINCIAN BARANG */
+
+#halaman-belanja .grid-rincian-belanja {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 2fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1.5fr);
+
+    gap: 20px;
+
+}
+
+
+/* 08. KOLOM LEBAR PENUH */
+
+#halaman-belanja .form-lebar-penuh {
+
+    grid-column: 1 / -1;
+
+}
+
+
+/* 09. JARAK LABEL DAN INPUT */
+
+#halaman-belanja
+.form-modern-belanja .form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+
+    min-width: 0;
+
+}
+
+
+/* 10. UKURAN INPUT */
+
+#halaman-belanja
+.form-modern-belanja input,
+
+#halaman-belanja
+.form-modern-belanja select {
+
+    width: 100%;
+
+    min-height: 46px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* 11. PANEL RINGKASAN NILAI */
+
+.ringkasan-nilai-form {
+
+    background: linear-gradient(
+        135deg,
+        #23323d,
+        #1b302e
+    );
+
+    border: 1px solid var(--dark-border);
+
+    border-left: 3px solid var(--primary);
+
+    border-radius: 12px;
+
+    padding: 24px;
+
+}
+
+
+/* 12. LABEL TOTAL */
+
+#halaman-belanja
+.ringkasan-nilai-form label {
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* 13. NOMINAL TOTAL OTOMATIS */
+
+#halaman-belanja
+.ringkasan-nilai-form #total {
+
+    background-color: transparent;
+
+    border: none;
+
+    box-shadow: none;
+
+    padding: 10px 0;
+
+    color: var(--primary);
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(22px, 3vw, 36px);
+
+    font-weight: 800;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+/* 14. KETERANGAN TOTAL */
+
+.ringkasan-nilai-form small {
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+
+}
+
+
+/* 15. WADAH TOMBOL */
+
+#halaman-belanja
+.form-modern-belanja .form-tombol {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 24px;
+
+}
+
+
+/* 16. UKURAN TOMBOL */
+
+#halaman-belanja
+.form-modern-belanja .tombol-simpan {
+
+    min-width: 180px;
+
+    min-height: 46px;
+
+}
+
+
+#halaman-belanja
+.form-modern-belanja .tombol-reset {
+
+    min-width: 100px;
+
+    min-height: 46px;
+
+}
+
+
+/* 17. RESPONSIVE TABLET */
+
+@media (max-width: 1200px) {
+
+    #halaman-belanja .grid-dokumen-belanja,
+
+    #halaman-belanja .grid-rincian-belanja {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* 18. RESPONSIVE SMARTPHONE */
+
+@media (max-width: 600px) {
+
+    #halaman-belanja .grid-dokumen-belanja,
+
+    #halaman-belanja .grid-rincian-belanja {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    #halaman-belanja .bagian-form-belanja {
+
+        padding: 16px;
+
+    }
+
+    #halaman-belanja
+    .bagian-form-belanja legend {
+
+        font-size: 13px;
+
+    }
+
+    .ringkasan-nilai-form {
+
+        padding: 18px;
+
+    }
+
+    #halaman-belanja
+    .form-modern-belanja .form-tombol {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    #halaman-belanja
+    .form-modern-belanja .tombol-simpan,
+
+    #halaman-belanja
+    .form-modern-belanja .tombol-reset {
+
+        width: 100%;
+
+    }
+
+}
+
+/* =====================================
+   UI.08C.1
+   MODERN TABLE DESIGN
+   ===================================== */
+
+
+/* 01. WADAH TABEL TRANSAKSI */
+
+.tabel-transaksi-scroll {
+
+    width: 100%;
+
+    max-height: 520px;
+
+    overflow: auto;
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 12px;
+
+    box-sizing: border-box;
+
+    scrollbar-width: thin;
+
+    scrollbar-color: #344852 #131b24;
+
+}
+
+
+/* 02. STRUKTUR TABEL */
+
+#halaman-belanja
+.tabel-transaksi-scroll table {
+
+    width: 100%;
+
+    min-width: 1450px;
+
+    margin: 0;
+
+    border-collapse: separate;
+
+    border-spacing: 0;
+
+    font-size: 12px;
+
+}
+
+
+/* 03. STICKY TABLE HEADER */
+
+#halaman-belanja
+.tabel-transaksi-scroll thead th {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 2;
+
+    background-color: #23323d;
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    padding: 16px 14px;
+
+    border-bottom: 1px solid
+        var(--dark-border);
+
+    vertical-align: middle;
+
+}
+
+
+/* 04. ISI TABEL */
+
+#halaman-belanja
+.tabel-transaksi-scroll tbody td {
+
+    padding: 16px 14px;
+
+    border-bottom: 1px solid
+        var(--dark-border);
+
+    vertical-align: middle;
+
+    line-height: 1.6;
+
+}
+
+
+/* 05. NAMA BARANG */
+
+#daftar-penerimaan td:nth-child(2) {
+
+    color: var(--text-primary);
+
+    font-weight: 600;
+
+    min-width: 170px;
+
+    text-align: left;
+
+}
+
+
+/* 06. TANGGAL DAN SATUAN */
+
+#daftar-penerimaan td:nth-child(3),
+
+#daftar-penerimaan td:nth-child(4) {
+
+    white-space: nowrap;
+
+}
+
+
+/* 07. HARGA SATUAN DAN JUMLAH HARGA */
+
+#daftar-penerimaan td:nth-child(6),
+
+#daftar-penerimaan td:nth-child(7) {
+
+    text-align: right;
+
+    white-space: nowrap;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+#halaman-belanja
+#daftar-penerimaan td:nth-child(7) {
+
+    color: var(--primary);
+
+    font-weight: 600;
+
+}
+
+
+/* 08. KOLOM DOKUMEN */
+
+#daftar-penerimaan td:nth-child(8),
+
+#daftar-penerimaan td:nth-child(9),
+
+#daftar-penerimaan td:nth-child(10) {
+
+    min-width: 135px;
+
+    font-size: 11px;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* 09. KOLOM AKSI */
+
+#daftar-penerimaan td:last-child {
+
+    min-width: 110px;
+
+    white-space: nowrap;
+
+    text-align: center;
+
+}
+
+
+/* 10. UKURAN TOMBOL IKON */
+
+#halaman-belanja
+#daftar-penerimaan .tombol-edit,
+
+#halaman-belanja
+#daftar-penerimaan .tombol-hapus {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 38px;
+
+    height: 38px;
+
+    padding: 0;
+
+    margin: 3px;
+
+    font-size: 0;
+
+    border-radius: 8px;
+
+    box-sizing: border-box;
+
+    vertical-align: middle;
+
+}
+
+
+/* 11. UKURAN IKON */
+
+#daftar-penerimaan .tombol-edit::before,
+
+#daftar-penerimaan .tombol-hapus::before {
+
+    content: "";
+
+    display: block;
+
+    width: 18px;
+
+    height: 18px;
+
+    background-color: currentColor;
+
+    mask-repeat: no-repeat;
+
+    mask-position: center;
+
+    mask-size: contain;
+
+    -webkit-mask-repeat: no-repeat;
+
+    -webkit-mask-position: center;
+
+    -webkit-mask-size: contain;
+
+}
+
+
+/* 12. IKON EDIT */
+
+#daftar-penerimaan .tombol-edit::before {
+
+    --ikon-edit: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m16 3 5 5M3 21l4-1 14-14-4-4L3 16z'/%3E%3C/svg%3E");
+
+    mask-image: var(--ikon-edit);
+
+    -webkit-mask-image: var(--ikon-edit);
+
+}
+
+
+/* 13. IKON HAPUS */
+
+#daftar-penerimaan .tombol-hapus::before {
+
+    --ikon-hapus: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7'/%3E%3C/svg%3E");
+
+    mask-image: var(--ikon-hapus);
+
+    -webkit-mask-image: var(--ikon-hapus);
+
+}
+
+
+/* 14. TOTAL BELANJA */
+
+#halaman-belanja
+.tabel-transaksi-scroll tfoot td {
+
+    background-color: #203632;
+
+    color: var(--primary);
+
+    padding: 18px 14px;
+
+    border-top: 2px solid
+        var(--dark-border);
+
+    font-weight: 700;
+
+}
+
+
+/* 15. NOMINAL TOTAL BELANJA */
+
+#halaman-belanja
+.tabel-transaksi-scroll #total-belanja {
+
+    color: var(--primary);
+
+    font-family: var(--font-heading);
+
+    font-size: 15px;
+
+    font-weight: 800;
+
+    text-align: right;
+
+    white-space: nowrap;
+
+}
+
+
+/* 16. MEMPERTAHANKAN FILTER */
+
+#daftar-penerimaan tr[hidden] {
+
+    display: none !important;
+
+}
+
+
+/* 17. FOKUS KEYBOARD */
+
+.tabel-transaksi-scroll:focus-visible {
+
+    outline: 2px solid var(--primary);
+
+    outline-offset: 3px;
+
+}
+
+
+/* 18. RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .tabel-transaksi-scroll {
+
+        max-height: 420px;
+
+    }
+
+}
+
+/* =====================================
+   UI.08C.2
+   PAGINATION TABEL TRANSAKSI
+   ===================================== */
+
+
+/* 01. WADAH PAGINATION */
+
+.pagination-belanja {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    padding: 18px 0;
+
+    margin-bottom: 24px;
+
+    border-bottom: 1px solid var(--dark-border);
+
+}
+
+
+/* 02. PILIHAN JUMLAH DATA */
+
+.pagination-pilihan {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+}
+
+
+/* 03. DROPDOWN JUMLAH DATA */
+
+#halaman-belanja #jumlah-data-halaman {
+
+    width: 75px;
+
+    min-height: 38px;
+
+    padding: 8px 10px;
+
+    background-color: var(--dark-background);
+
+    color: var(--text-primary);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 8px;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+}
+
+
+/* 04. INFORMASI JUMLAH DATA */
+
+.informasi-pagination {
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+/* 05. NAVIGASI HALAMAN */
+
+.pagination-navigasi {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+}
+
+
+/* 06. TOMBOL NAVIGASI */
+
+.pagination-navigasi button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 38px;
+
+    height: 38px;
+
+    padding: 0;
+
+    background-color: var(--dark-elevated);
+
+    color: var(--text-primary);
+
+    border: 1px solid var(--dark-border);
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+
+}
+
+
+/* 07. IKON NAVIGASI */
+
+.pagination-navigasi button svg {
+
+    width: 18px;
+
+    height: 18px;
+
+}
+
+
+/* 08. EFEK HOVER */
+
+.pagination-navigasi button:not(:disabled):hover {
+
+    background-color: var(--primary);
+
+    color: var(--dark-background);
+
+    border-color: var(--primary);
+
+}
+
+
+/* 09. TOMBOL TIDAK AKTIF */
+
+.pagination-navigasi button:disabled {
+
+    opacity: 0.35;
+
+    cursor: not-allowed;
+
+}
+
+
+/* 10. NOMOR HALAMAN AKTIF */
+
+#nomor-halaman-aktif {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 64px;
+
+    height: 38px;
+
+    padding: 0 12px;
+
+    box-sizing: border-box;
+
+    background-color: var(--primary);
+
+    color: var(--dark-background);
+
+    border-radius: 8px;
+
+    font-family: var(--font-heading);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+/* 11. MENYEMBUNYIKAN BARIS
+       DI LUAR HALAMAN AKTIF */
+
+#daftar-penerimaan tr.pagination-tersembunyi {
+
+    display: none !important;
+
+}
+
+
+/* 12. RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .pagination-belanja {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 16px;
+
+    }
+
+    .informasi-pagination {
+
+        text-align: center;
+
+    }
+
+}
+
+
+/* 13. AKSESIBILITAS ANIMASI */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagination-navigasi button {
+
+        transition: none;
+
+    }
+
+}
+
+/* =====================================
+   UI.09A
+   CUSTOM LOGO & BRAND IDENTITY
+   ===================================== */
+
+
+/* 01. WADAH LOGO APLIKASI */
+
+.app-brand .brand-icon {
+
+    width: 54px;
+
+    height: 54px;
+
+    min-width: 54px;
+
+    flex-shrink: 0;
+
+    background-color: #ffffff;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-shadow: 0 4px 12px
+        rgba(0, 0, 0, 0.15);
+
+}
+
+
+/* 02. GAMBAR LOGO */
+
+.app-brand .logo-aplikasi {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    transform: scale(1.65);
+
+}
+
+
+/* 03. IDENTITAS APLIKASI */
+
+.app-brand {
+
+    gap: 14px;
+
+}
+
+
+.app-brand h1 {
+
+    font-weight: 800;
+
+    letter-spacing: -0.8px;
+
+}
+
+
+/* 04. RESPONSIVE LOGO */
+
+@media (max-width: 600px) {
+
+    .app-brand .brand-icon {
+
+        width: 44px;
+
+        height: 44px;
+
+        min-width: 44px;
+
+        border-radius: 10px;
+
+    }
+
+}
+
+/* =====================================
+   UI.09B
+   NAVIGATION MENU ICONS
+   ===================================== */
+
+
+/* 01. LAYOUT TOMBOL NAVIGASI */
+
+.sidebar .menu-navigasi button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 12px 16px;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    white-space: nowrap;
+
+}
+
+
+/* 02. STRUKTUR DASAR IKON */
+
+.sidebar .menu-navigasi button::before {
+
+    content: "";
+
+    display: inline-block;
+
+    width: 17px;
+
+    height: 17px;
+
+    flex-shrink: 0;
+
+    background-color: currentColor;
+
+    mask-image: var(--ikon-menu);
+
+    mask-repeat: no-repeat;
+
+    mask-position: center;
+
+    mask-size: contain;
+
+    -webkit-mask-image: var(--ikon-menu);
+
+    -webkit-mask-repeat: no-repeat;
+
+    -webkit-mask-position: center;
+
+    -webkit-mask-size: contain;
+
+}
+
+
+/* 03. IKON DASHBOARD */
+
+.menu-navigasi > li:nth-child(1) {
+
+    --ikon-menu: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Crect x='3' y='3' width='7' height='9' rx='1'/%3E%3Crect x='14' y='3' width='7' height='5' rx='1'/%3E%3Crect x='14' y='12' width='7' height='9' rx='1'/%3E%3Crect x='3' y='16' width='7' height='5' rx='1'/%3E%3C/svg%3E");
+
+}
+
+
+/* 04. IKON LAPORAN BELANJA */
+
+.menu-navigasi > li:nth-child(2) {
+
+    --ikon-menu: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='9' cy='21' r='1'/%3E%3Ccircle cx='20' cy='21' r='1'/%3E%3Cpath d='M2 3h3l3 13h12l3-10H6'/%3E%3C/svg%3E");
+
+}
+
+
+/* 05. IKON KARTU PERSEDIAAN */
+
+.menu-navigasi > li:nth-child(3) {
+
+    --ikon-menu: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='4' width='14' height='18' rx='2'/%3E%3Crect x='9' y='2' width='6' height='4' rx='1'/%3E%3Cpath d='M9 11h6M9 15h6M9 19h4'/%3E%3C/svg%3E");
+
+}
+
+
+/* 06. IKON JENIS BARANG */
+
+.menu-navigasi > li:nth-child(4) {
+
+    --ikon-menu: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='m12 2 5 3v6l-5 3-5-3V5zM7 5l5 3 5-3M12 8v6M7 11l-5 3v5l5 3 5-3v-5M2 14l5 3 5-3M7 17v5M17 11l5 3v5l-5 3-5-3M12 14l5 3 5-3M17 17v5'/%3E%3C/svg%3E");
+
+}
+
+
+/* 07. IKON LAPORAN TRIWULAN */
+
+.menu-navigasi > li:nth-child(5) {
+
+    --ikon-menu: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18M8 16v-5M13 16V7M18 16V4'/%3E%3C/svg%3E");
+
+}
+
+
+/* 08. IKON LAPORAN SEMESTER */
+
+.menu-navigasi > li:nth-child(6) {
+
+    --ikon-menu: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='7' y='6' width='13' height='16' rx='2'/%3E%3Cpath d='M16 6V2H4v16h3M11 11h5M11 15h5M11 19h3'/%3E%3C/svg%3E");
+
+}
+
+
+/* 09. IKON LAPORAN TAHUNAN */
+
+.menu-navigasi > li:nth-child(7) {
+
+    --ikon-menu: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18M8 14h2M14 14h2M8 17h2M14 17h2'/%3E%3C/svg%3E");
+
+}
+
+
+/* 10. IKON PENGATURAN */
+
+.menu-navigasi > li:nth-child(8) {
+
+    --ikon-menu: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m10 2-.7 3.1-2 .9-2.8-1.6-2 3.4 2.3 2.2v2.8l-2.3 2.2 2 3.4 2.8-1.6 2 .9.7 3.3h4l.7-3.3 2-.9 2.8 1.6 2-3.4-2.3-2.2V10l2.3-2.2-2-3.4L16.7 6l-2-.9L14 2z'/%3E%3Ccircle cx='12' cy='11.5' r='3'/%3E%3C/svg%3E");
+
+}
+
+
+/* 11. MENU AKTIF */
+
+.sidebar .menu-navigasi li.menu-aktif {
+
+    background-color: rgba(53, 213, 124, 0.08);
+
+    border-color: var(--primary);
+
+}
+
+
+.sidebar .menu-navigasi li.menu-aktif button {
+
+    color: var(--primary);
+
+    font-weight: 600;
+
+}
+
+
+/* 12. EFEK HOVER */
+
+.sidebar .menu-navigasi button:hover {
+
+    color: var(--primary);
+
+}
+
+
+/* 13. RESPONSIVE NAVIGATION */
+
+@media (max-width: 768px) {
+
+    .sidebar .menu-navigasi button {
+
+        padding: 10px 13px;
+
+        font-size: 11px;
+
+        gap: 6px;
+
+    }
+
+    .sidebar .menu-navigasi button::before {
+
+        width: 15px;
+
+        height: 15px;
+
+    }
+
+}
+
+/* =====================================
+   UI.09C.1
+   ANIMATION & MICROINTERACTIONS
+   ===================================== */
+
+
+/* 01. ANIMASI KEMUNCULAN HALAMAN */
+
+@keyframes halamanMasuk {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+
+/* 02. ANIMASI KEMUNCULAN KARTU */
+
+@keyframes kartuMasuk {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(8px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* 03. MENERAPKAN ANIMASI HALAMAN */
+
+@media screen and (prefers-reduced-motion: no-preference) {
+
+    .konten .halaman {
+
+        animation: halamanMasuk 0.3s ease-out;
+
+    }
+
+
+    /* Animasi kartu statistik */
+
+    #halaman-dashboard .kartu {
+
+        animation: kartuMasuk 0.4s ease-out both;
+
+    }
+
+
+    /* Jeda kemunculan setiap kartu */
+
+    #halaman-dashboard .kartu:nth-child(1) {
+
+        animation-delay: 0.05s;
+
+    }
+
+    #halaman-dashboard .kartu:nth-child(2) {
+
+        animation-delay: 0.10s;
+
+    }
+
+    #halaman-dashboard .kartu:nth-child(3) {
+
+        animation-delay: 0.15s;
+
+    }
+
+    #halaman-dashboard .kartu:nth-child(4) {
+
+        animation-delay: 0.20s;
+
+    }
+
+}
+
+
+/* 04. TRANSISI MENU NAVIGASI */
+
+.sidebar .menu-navigasi li,
+
+.sidebar .menu-navigasi button {
+
+    transition:
+
+        background-color 0.2s ease,
+
+        border-color 0.2s ease,
+
+        color 0.2s ease,
+
+        box-shadow 0.2s ease;
+
+}
+
+
+/* 05. HOVER MENU NAVIGASI */
+
+.sidebar .menu-navigasi li:hover {
+
+    border-color: var(--primary);
+
+    background-color:
+        rgba(53, 213, 124, 0.08);
+
+}
+
+
+.sidebar .menu-navigasi li:hover button {
+
+    color: var(--primary);
+
+}
+
+
+/* 06. TRANSISI KARTU DASHBOARD */
+
+#halaman-dashboard .kartu {
+
+    transition:
+
+        transform 0.25s ease,
+
+        border-color 0.25s ease,
+
+        box-shadow 0.25s ease;
+
+}
+
+
+/* 07. HOVER KARTU DASHBOARD */
+
+@media (hover: hover) {
+
+    #halaman-dashboard .kartu:hover {
+
+        transform: translateY(-3px);
+
+        border-color: var(--primary);
+
+        box-shadow:
+            0 8px 24px rgba(0, 0, 0, 0.25);
+
+    }
+
+}
+
+
+/* 08. TRANSISI TOMBOL */
+
+.tombol-simpan,
+
+.tombol-reset,
+
+.tombol-edit,
+
+.tombol-hapus,
+
+.pagination-navigasi button,
+
+#lihat-semua-transaksi {
+
+    transition:
+
+        background-color 0.2s ease,
+
+        border-color 0.2s ease,
+
+        color 0.2s ease,
+
+        transform 0.15s ease;
+
+}
+
+
+/* 09. EFEK TOMBOL KETIKA DITEKAN */
+
+.tombol-simpan:active,
+
+.tombol-reset:active,
+
+.tombol-edit:active,
+
+.tombol-hapus:active,
+
+.pagination-navigasi button:not(:disabled):active,
+
+#lihat-semua-transaksi:active {
+
+    transform: scale(0.96);
+
+}
+
+
+/* 10. SCROLLBAR NAVIGASI DARK MODE */
+
+.sidebar,
+
+.sidebar .menu-navigasi {
+
+    scrollbar-width: thin;
+
+    scrollbar-color: #344852 #131b24;
+
+}
+
+
+.sidebar::-webkit-scrollbar,
+
+.sidebar .menu-navigasi::-webkit-scrollbar {
+
+    height: 6px;
+
+    width: 6px;
+
+}
+
+
+.sidebar::-webkit-scrollbar-track,
+
+.sidebar .menu-navigasi::-webkit-scrollbar-track {
+
+    background-color: #131b24;
+
+    border-radius: 10px;
+
+}
+
+
+.sidebar::-webkit-scrollbar-thumb,
+
+.sidebar .menu-navigasi::-webkit-scrollbar-thumb {
+
+    background-color: #344852;
+
+    border-radius: 10px;
+
+}
+
+
+.sidebar::-webkit-scrollbar-thumb:hover,
+
+.sidebar .menu-navigasi::-webkit-scrollbar-thumb:hover {
+
+    background-color: #35d57c;
+
+}
+
+
+/* 11. FOKUS MENU MELALUI KEYBOARD */
+
+.sidebar .menu-navigasi button:focus-visible {
+
+    outline: 2px solid var(--primary);
+
+    outline-offset: 3px;
+
+}
+
+
+/* 12. AKSESIBILITAS ANIMASI */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .konten .halaman,
+
+    #halaman-dashboard .kartu,
+
+    .sidebar .menu-navigasi li,
+
+    .sidebar .menu-navigasi button,
+
+    .tombol-simpan,
+
+    .tombol-reset,
+
+    .tombol-edit,
+
+    .tombol-hapus,
+
+    .pagination-navigasi button,
+
+    #lihat-semua-transaksi {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        transform: none !important;
+
+    }
+
+}
+
+/* =====================================
+   UI.09C.2
+   TOAST NOTIFICATION
+   ===================================== */
+
+
+/* 01. WADAH NOTIFIKASI */
+
+#toast-container {
+
+    position: fixed;
+
+    top: 24px;
+
+    right: 24px;
+
+    width: 380px;
+
+    max-width: calc(100vw - 48px);
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    z-index: 9999;
+
+    pointer-events: none;
+
+}
+
+
+/* 02. KARTU NOTIFIKASI */
+
+.toast-notifikasi {
+
+    --warna-toast: #35d57c;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 18px;
+
+    background-color: #23323d;
+
+    border: 1px solid #344852;
+
+    border-left: 4px solid var(--warna-toast);
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.3);
+
+    box-sizing: border-box;
+
+    pointer-events: auto;
+
+    animation: toastMasuk 0.3s ease-out;
+
+}
+
+
+/* 03. WARNA NOTIFIKASI */
+
+.toast-notifikasi.sukses {
+
+    --warna-toast: #35d57c;
+
+}
+
+
+.toast-notifikasi.info {
+
+    --warna-toast: #60a5fa;
+
+}
+
+
+.toast-notifikasi.peringatan {
+
+    --warna-toast: #f5db48;
+
+}
+
+
+.toast-notifikasi.error {
+
+    --warna-toast: #f05283;
+
+}
+
+
+/* 04. WADAH IKON */
+
+.toast-ikon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 40px;
+
+    height: 40px;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background-color: #131b24;
+
+    color: var(--warna-toast);
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+}
+
+
+/* 05. ISI NOTIFIKASI */
+
+.toast-isi {
+
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+
+    gap: 6px;
+
+    min-width: 0;
+
+}
+
+
+/* 06. JUDUL NOTIFIKASI */
+
+.toast-judul {
+
+    color: #f8fafc;
+
+    font-family: var(--font-heading);
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* 07. PESAN NOTIFIKASI */
+
+.toast-pesan {
+
+    color: #9aadb8;
+
+    font-family: var(--font-body);
+
+    font-size: 11px;
+
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* 08. TOMBOL TUTUP */
+
+.toast-tutup {
+
+    background: transparent;
+
+    border: none;
+
+    color: #9aadb8;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    padding: 4px;
+
+}
+
+
+.toast-tutup:hover {
+
+    color: #ffffff;
+
+}
+
+
+.toast-tutup:focus-visible {
+
+    outline: 2px solid var(--warna-toast);
+
+    outline-offset: 3px;
+
+}
+
+
+/* 09. ANIMASI NOTIFIKASI MASUK */
+
+@keyframes toastMasuk {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateX(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateX(0);
+
+    }
+
+}
+
+
+/* 10. RESPONSIVE SMARTPHONE */
+
+@media (max-width: 600px) {
+
+    #toast-container {
+
+        top: 12px;
+
+        right: 12px;
+
+        left: 12px;
+
+        width: auto;
+
+        max-width: none;
+
+    }
+
+}
+
+
+/* 11. NOTIFIKASI TIDAK IKUT DICETAK */
+
+@media print {
+
+    #toast-container {
+
+        display: none !important;
+
+    }
+
+}
+
+
+/* 12. AKSESIBILITAS ANIMASI */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .toast-notifikasi {
+
+        animation: none;
+
+    }
+
+}
+
+/* =====================================
+   UI.09C.3
+   CUSTOM CONFIRMATION DIALOG
+   ===================================== */
+
+
+/* 01. WADAH DIALOG */
+
+.dialog-hapus-barang {
+
+    width: 480px;
+
+    max-width: calc(100vw - 32px);
+
+    max-height: calc(100dvh - 32px);
+
+    margin: auto;
+
+    padding: 28px;
+
+    overflow-y: auto;
+
+    background-color: #1b2933;
+
+    color: #f8fafc;
+
+    border: 1px solid #344852;
+
+    border-radius: 20px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 20px 80px rgba(0, 0, 0, 0.45);
+
+    color-scheme: dark;
+
+    font-family: var(--font-body);
+
+}
+
+
+/* 02. DIALOG TERTUTUP */
+
+.dialog-hapus-barang:not([open]) {
+
+    display: none;
+
+}
+
+
+/* 03. BACKGROUND DI BELAKANG DIALOG */
+
+.dialog-hapus-barang::backdrop {
+
+    background-color: rgba(5, 12, 18, 0.75);
+
+    backdrop-filter: blur(4px);
+
+}
+
+
+/* 04. HEADER DIALOG */
+
+.dialog-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 22px;
+
+}
+
+
+/* 05. IKON HAPUS */
+
+.dialog-ikon-hapus {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 58px;
+
+    height: 58px;
+
+    color: #f05283;
+
+    background-color:
+        rgba(240, 82, 131, 0.12);
+
+    border: 1px solid
+        rgba(240, 82, 131, 0.25);
+
+    border-radius: 14px;
+
+}
+
+
+.dialog-ikon-hapus svg {
+
+    width: 28px;
+
+    height: 28px;
+
+}
+
+
+/* 06. TOMBOL TUTUP */
+
+.dialog-tutup {
+
+    background: transparent;
+
+    color: #9aadb8;
+
+    border: none;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    padding: 6px 10px;
+
+}
+
+
+.dialog-tutup:hover {
+
+    color: #ffffff;
+
+}
+
+
+/* 07. JUDUL DIALOG */
+
+#judul-dialog-hapus {
+
+    color: #f8fafc;
+
+    font-family: var(--font-heading);
+
+    font-size: 22px;
+
+    font-weight: 800;
+
+    margin: 0 0 12px;
+
+}
+
+
+#pesan-dialog-hapus {
+
+    color: #9aadb8;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    margin-bottom: 22px;
+
+}
+
+
+/* 08. PANEL INFORMASI BARANG */
+
+.dialog-detail-barang {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    padding: 20px;
+
+    background-color: #23323d;
+
+    border: 1px solid #344852;
+
+    border-radius: 12px;
+
+}
+
+
+.dialog-detail-barang span {
+
+    color: #9aadb8;
+
+    font-size: 12px;
+
+}
+
+
+.dialog-detail-barang strong {
+
+    color: #f8fafc;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+#dialog-nama-barang {
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+}
+
+
+.dialog-detail-barang hr {
+
+    width: 100%;
+
+    border: none;
+
+    border-top: 1px solid #344852;
+
+    margin: 3px 0;
+
+}
+
+
+/* 09. BARIS INFORMASI */
+
+.dialog-detail-baris {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 16px;
+
+}
+
+
+.dialog-detail-baris strong {
+
+    min-width: 0;
+
+    text-align: right;
+
+}
+
+
+/* 10. NOMINAL BARANG */
+
+#dialog-nominal-barang {
+
+    color: #f8fafc;
+
+    font-family: var(--font-heading);
+
+    font-size: 24px;
+
+    font-weight: 800;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+/* 11. PERINGATAN PENGHAPUSAN */
+
+.dialog-peringatan {
+
+    background-color:
+        rgba(245, 219, 72, 0.08);
+
+    color: #f5db48;
+
+    border: 1px solid
+        rgba(245, 219, 72, 0.20);
+
+    border-radius: 9px;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+    padding: 14px;
+
+    margin: 20px 0;
+
+}
+
+
+/* 12. WADAH TOMBOL */
+
+.dialog-tombol {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12px;
+
+}
+
+
+/* 13. DESAIN DASAR TOMBOL */
+
+.dialog-tombol button {
+
+    min-height: 46px;
+
+    padding: 12px 16px;
+
+    border-radius: 9px;
+
+    font-family: var(--font-body);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+
+}
+
+
+/* 14. TOMBOL BATAL */
+
+.dialog-batal {
+
+    background-color: #23323d;
+
+    color: #f8fafc;
+
+    border: 1px solid #344852;
+
+}
+
+
+.dialog-batal:hover {
+
+    background-color: #344852;
+
+}
+
+
+/* 15. TOMBOL KONFIRMASI HAPUS */
+
+.dialog-konfirmasi-hapus {
+
+    background-color: #be123c;
+
+    color: #ffffff;
+
+    border: 1px solid #be123c;
+
+}
+
+
+.dialog-konfirmasi-hapus:hover {
+
+    background-color: #9f1239;
+
+    border-color: #9f1239;
+
+}
+
+
+/* 16. FOKUS KEYBOARD */
+
+.dialog-hapus-barang button:focus-visible {
+
+    outline: 2px solid #35d57c;
+
+    outline-offset: 3px;
+
+}
+
+
+/* 17. ANIMASI DIALOG */
+
+@keyframes dialogMasuk {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(12px)
+            scale(0.97);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+.dialog-hapus-barang[open] {
+
+    animation: dialogMasuk 0.25s ease-out;
+
+}
+
+
+/* 18. RESPONSIVE SMARTPHONE */
+
+@media (max-width: 600px) {
+
+    .dialog-hapus-barang {
+
+        padding: 20px;
+
+        border-radius: 14px;
+
+    }
+
+    #judul-dialog-hapus {
+
+        font-size: 19px;
+
+    }
+
+    #dialog-nominal-barang {
+
+        font-size: 20px;
+
+    }
+
+}
+
+
+/* 19. AKSESIBILITAS ANIMASI */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .dialog-hapus-barang[open] {
+
+        animation: none;
+
+    }
+
+    .dialog-tombol button {
+
+        transition: none;
+
+    }
+
+}
+
+
+/* 20. SEMBUNYIKAN SAAT DICETAK */
+
+@media print {
+
+    .dialog-hapus-barang {
+
+        display: none !important;
+
+    }
+
+}
+
+/* =====================================
+   UI.10A
+   RESPONSIVE DESIGN
+   SIMPERSEDIAAN
+   ===================================== */
+
+@media screen {
+
+    /* 01. STRUKTUR UTAMA APLIKASI */
+
+    .layout,
+    .sidebar,
+    .konten,
+    .halaman,
+    .dashboard-panel-grid {
+
+        min-width: 0;
+
+        max-width: 100%;
+
+        box-sizing: border-box;
+
+    }
+
+
+    /* 02. PANEL DASHBOARD */
+
+    #halaman-dashboard .panel-grafik-spj,
+    #halaman-dashboard .panel-transaksi-terbaru,
+    #halaman-dashboard .panel-belanja-bulanan,
+    #halaman-dashboard .kartu,
+    #halaman-dashboard .tabel-persediaan {
+
+        min-width: 0;
+
+        max-width: 100%;
+
+        box-sizing: border-box;
+
+    }
+
+
+    /* 03. PENYESUAIAN UKURAN TEKS */
+
+    #halaman-dashboard .kartu p,
+    #total-belanja-tahunan,
+    #nominal-bulan-grafik {
+
+        overflow-wrap: anywhere;
+
+    }
+
+
+    /* 04. NAVIGASI HORIZONTAL */
+
+    .sidebar .menu-navigasi {
+
+        flex-wrap: nowrap;
+
+        overflow-x: auto;
+
+        max-width: 100%;
+
+        overscroll-behavior-x: contain;
+
+    }
+
+
+    .sidebar .menu-navigasi li {
+
+        flex-shrink: 0;
+
+    }
+
+
+    /* 05. SCROLLBAR KHUSUS TABEL */
+
+    .tabel-transaksi-scroll,
+    .tabel-dokumen-scroll,
+    .tabel-laporan-scroll,
+    .grafik-belanja-scroll {
+
+        width: 100%;
+
+        min-width: 0;
+
+        max-width: 100%;
+
+        overflow-x: auto;
+
+    }
+
+
+    /* 06. FORMULIR DAN PANEL BELANJA */
+
+    #halaman-belanja .form-persediaan,
+    #halaman-belanja .tabel-persediaan,
+    #halaman-belanja .filter-belanja,
+    #halaman-belanja .ringkasan-dokumen,
+    #halaman-belanja .laporan-belanja,
+    #halaman-belanja .rekonsiliasi {
+
+        min-width: 0;
+
+        max-width: 100%;
+
+        box-sizing: border-box;
+
+    }
+
+
+    #halaman-belanja .form-group {
+
+        min-width: 0;
+
+    }
+
+
+    #halaman-belanja .form-group input,
+    #halaman-belanja .form-group select,
+    #halaman-belanja .form-group textarea {
+
+        min-width: 0;
+
+        max-width: 100%;
+
+    }
+
+}
+
+
+/* =====================================
+   07. TABLET DAN LAPTOP KECIL
+   ===================================== */
+
+@media screen and (max-width: 1250px) {
+
+    body {
+
+        padding: 20px;
+
+    }
+
+
+    /* Dashboard menjadi vertikal */
+
+    #halaman-dashboard .dashboard-panel-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 18px;
+
+    }
+
+
+    /* Statistik menjadi dua kolom */
+
+    #halaman-dashboard .kartu-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 16px;
+
+    }
+
+
+    /* Formulir menjadi dua kolom */
+
+    #halaman-belanja .grid-dokumen-belanja,
+    #halaman-belanja .grid-rincian-belanja,
+    #halaman-belanja .filter-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* =====================================
+   08. TABLET KECIL
+   ===================================== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+
+        padding: 16px;
+
+    }
+
+
+    .layout {
+
+        gap: 18px;
+
+    }
+
+
+    .app-header {
+
+        gap: 12px;
+
+        padding-bottom: 18px;
+
+        margin-bottom: 12px;
+
+    }
+
+
+    .app-brand {
+
+        min-width: 0;
+
+        max-width: 100%;
+
+    }
+
+
+    .app-brand h1 {
+
+        font-size: 22px;
+
+    }
+
+
+    .app-info {
+
+        font-size: 11px;
+
+    }
+
+
+    /* Donut chart menjadi satu kolom */
+
+    #halaman-dashboard
+    .dashboard-panel-grid .grafik-layout {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 24px;
+
+    }
+
+
+    #halaman-dashboard
+    .dashboard-panel-grid .donut-spj {
+
+        width: 220px;
+
+        max-width: 100%;
+
+    }
+
+
+    /* Ukuran judul panel */
+
+    #halaman-dashboard .grafik-header h3 {
+
+        font-size: 17px;
+
+    }
+
+
+    /* Panel pratinjau laporan */
+
+    #halaman-belanja .laporan-belanja {
+
+        padding: 16px;
+
+    }
+
+
+    #halaman-belanja .judul-laporan-belanja {
+
+        padding: 14px;
+
+    }
+
+}
+
+
+/* =====================================
+   09. SMARTPHONE
+   ===================================== */
+
+@media screen and (max-width: 600px) {
+
+    body {
+
+        padding: 12px;
+
+    }
+
+
+    /* HEADER APLIKASI */
+
+    .app-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 8px;
+
+    }
+
+
+    .app-brand {
+
+        gap: 10px;
+
+    }
+
+
+    .app-brand h1 {
+
+        font-size: 20px;
+
+    }
+
+
+    .app-brand p {
+
+        font-size: 9px;
+
+        letter-spacing: 0.3px;
+
+    }
+
+
+    .app-brand > div:last-child {
+
+        min-width: 0;
+
+        overflow-wrap: anywhere;
+
+    }
+
+
+    .app-info {
+
+        font-size: 10px;
+
+    }
+
+
+    /* NAVIGASI */
+
+    .sidebar .menu-navigasi {
+
+        gap: 6px;
+
+        padding-bottom: 10px;
+
+    }
+
+
+    .sidebar .menu-navigasi button {
+
+        min-height: 42px;
+
+        padding: 10px 13px;
+
+        font-size: 11px;
+
+    }
+
+
+    /* PILIHAN BULAN DAN TAHUN */
+
+    #halaman-dashboard .periode {
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+
+    }
+
+
+    #halaman-dashboard .pilihan-periode {
+
+        min-width: 0;
+
+    }
+
+
+    #halaman-dashboard .pilihan-periode select {
+
+        width: 100%;
+
+        min-width: 0;
+
+        min-height: 44px;
+
+    }
+
+
+    /* PANEL DASHBOARD */
+
+    #halaman-dashboard .dashboard-panel-grid {
+
+        gap: 14px;
+
+    }
+
+
+    #halaman-dashboard .panel-grafik-spj,
+    #halaman-dashboard .panel-transaksi-terbaru,
+    #halaman-dashboard .panel-belanja-bulanan {
+
+        padding: 16px;
+
+        border-radius: 12px;
+
+    }
+
+
+    /* DONUT CHART */
+
+    #halaman-dashboard
+    .dashboard-panel-grid .donut-spj {
+
+        width: 200px;
+
+        max-width: 100%;
+
+    }
+
+
+    #persen-spj {
+
+        font-size: 32px;
+
+    }
+
+
+    .donut-tengah span {
+
+        font-size: 9px;
+
+    }
+
+
+    /* KARTU STATISTIK */
+
+    #halaman-dashboard .kartu-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 12px;
+
+    }
+
+
+    #halaman-dashboard .kartu {
+
+        min-height: 145px;
+
+        padding: 18px;
+
+    }
+
+
+    #halaman-dashboard .kartu p {
+
+        font-size: 24px;
+
+    }
+
+
+    /* TRANSAKSI TERBARU */
+
+    .item-transaksi-terbaru {
+
+        padding: 12px;
+
+        gap: 10px;
+
+    }
+
+
+    .detail-transaksi-terbaru {
+
+        min-width: 0;
+
+    }
+
+
+    .nominal-transaksi-terbaru {
+
+        width: 100%;
+
+        text-align: right;
+
+        white-space: normal;
+
+        overflow-wrap: anywhere;
+
+    }
+
+
+    /* GRAFIK BELANJA BULANAN */
+
+    .grafik-belanja-area {
+
+        min-width: 600px;
+
+    }
+
+
+    #total-belanja-tahunan {
+
+        font-size: 23px;
+
+    }
+
+
+    #nominal-bulan-grafik {
+
+        font-size: 19px;
+
+    }
+
+
+    /* TABEL DASHBOARD */
+
+    #halaman-dashboard .tabel-persediaan {
+
+        overflow-x: auto;
+
+        padding: 14px;
+
+    }
+
+
+    #halaman-dashboard .tabel-persediaan table {
+
+        min-width: 620px;
+
+    }
+
+
+    /* FORMULIR BELANJA */
+
+    #halaman-belanja .grid-dokumen-belanja,
+    #halaman-belanja .grid-rincian-belanja,
+    #halaman-belanja .filter-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 16px;
+
+    }
+
+
+    #halaman-belanja .form-persediaan,
+    #halaman-belanja .tabel-persediaan,
+    #halaman-belanja .filter-belanja,
+    #halaman-belanja .ringkasan-dokumen,
+    #halaman-belanja .rekonsiliasi,
+    #halaman-belanja .laporan-belanja {
+
+        padding: 12px;
+
+        border-radius: 12px;
+
+    }
+
+
+    #halaman-belanja .form-group input,
+    #halaman-belanja .form-group select,
+    #halaman-belanja .form-group textarea {
+
+        font-size: 16px;
+
+        min-height: 46px;
+
+        width: 100%;
+
+    }
+
+
+    /* TOMBOL FORMULIR */
+
+    #halaman-belanja .form-tombol {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+
+    #halaman-belanja .tombol-simpan,
+    #halaman-belanja .tombol-reset,
+    #halaman-belanja #reset-filter-belanja {
+
+        width: 100%;
+
+        min-height: 46px;
+
+    }
+
+
+    /* RINGKASAN NILAI BELANJA */
+
+    #halaman-belanja
+    .ringkasan-nilai-form #total {
+
+        font-size: clamp(15px, 4.5vw, 24px);
+
+    }
+
+
+    /* INFORMASI HASIL PENCARIAN */
+
+    .informasi-filter {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        overflow-wrap: anywhere;
+
+    }
+
+
+    /* TABEL TRANSAKSI */
+
+    .tabel-transaksi-scroll {
+
+        max-height: 420px;
+
+    }
+
+
+    /* PRATINJAU LAPORAN */
+
+    #halaman-belanja .judul-laporan-belanja h2 {
+
+        font-size: 15px;
+
+    }
+
+
+    #halaman-belanja .judul-laporan-belanja h3 {
+
+        font-size: 12px;
+
+    }
+
+
+    /* PAGINATION */
+
+    .pagination-belanja {
+
+        gap: 14px;
+
+    }
+
+
+    /* DIALOG PENGHAPUSAN */
+
+    .dialog-hapus-barang {
+
+        width: calc(100vw - 24px);
+
+        max-width: calc(100vw - 24px);
+
+        max-height: calc(100dvh - 24px);
+
+        padding: 18px;
+
+    }
+
+
+    .dialog-detail-barang {
+
+        padding: 14px;
+
+    }
+
+
+    .dialog-tombol button {
+
+        padding: 10px 8px;
+
+        font-size: 12px;
+
+    }
+
+
+    /* NOTIFIKASI */
+
+    #toast-container {
+
+        top: 10px;
+
+        right: 10px;
+
+        left: 10px;
+
+        width: auto;
+
+    }
+
+
+    .toast-notifikasi {
+
+        padding: 14px;
+
+        gap: 10px;
+
+    }
+
+}

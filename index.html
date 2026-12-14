@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>SIMPERSEDIAAN v2 (uji coba)</title>
+
+
+    <!-- 01. LOGO APLIKASI -->
+
+    <link rel="icon"
+        type="image/webp"
+        href="logo-simpersediaan.webp">
+
+
+    <!-- 02. CSS UTAMA -->
+
+    <link rel="stylesheet"
+        href="style.css">
+
+
+    <!-- 03. TEMA APLIKASI -->
+
+    <link rel="stylesheet"
+        href="theme-dark.css?v=15">
+
+    <link rel="stylesheet"
+        href="theme-light.css?v=2">
+
+
+    <!-- 04. PENGATURAN APLIKASI -->
+
+    <!-- 05. MASTER DATA PERSEDIAAN -->
+
+    <link rel="stylesheet"
+        href="master-nusp.css?v=10">
+
+
+    <!-- 06. INTEGRASI MASTER NUSP -->
+
+    <!-- 07. TAMPILAN IDENTITAS NUSP -->
+
+    <!-- 08. REKAPITULASI JENIS BARANG -->
+
+    <!-- 09. KARTU PERSEDIAAN -->
+
+    <!-- 10. PENGATURAN TEMA -->
+
+    <script src="theme.js?v=2"></script>
+
+
+</head>
+
+<body>
+
+
+<!-- HEADER APLIKASI SIMPERSEDIAAN -->
+
+<header class="app-header">
+
+    <div class="app-brand">
+
+        <div class="brand-icon">
+
+            <img
+                src="logo-simpersediaan.webp"
+                alt="Logo SIMPERSEDIAAN"
+                class="logo-aplikasi">
+
+        </div>
+
+        <div>
+
+            <h1>
+                sim<span>persediaan</span>
+            </h1>
+
+            <p>
+                BADAN KESBANGPOL KOTA SALATIGA
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- UI.10B - HEADER THEME CONTROL -->
+
+    <div class="pengaturan-tema-header">
+
+        <div class="app-info">
+
+            Sistem Administrasi Persediaan
+
+        </div>
+
+        <div class="kontrol-tema">
+
+            <!-- Ikon pengaturan tema -->
+
+            <svg viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <circle cx="12" cy="12" r="4"/>
+
+                <path d="M12 2v2M12 20v2
+                    M2 12h2M20 12h2
+                    M4.93 4.93l1.42 1.42
+                    M17.65 17.65l1.42 1.42
+                    M4.93 19.07l1.42-1.42
+                    M17.65 6.35l1.42-1.42"/>
+
+            </svg>
+
+            <!-- Pilihan tema aplikasi -->
+
+            <select id="pilihan-tema-aplikasi"
+                aria-label="Tema aplikasi">
+
+                <option value="dark">
+                    Dark Mode
+                </option>
+
+                <option value="light">
+                    Light Mode
+                </option>
+
+                <option value="system">
+                    System Default
+                </option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<div class="layout">
+
+    <div class="sidebar">
+
+        <h2>Menu Utama</h2>
+
+        <ul class="menu-navigasi">
+
+            <li class="menu-aktif">
+                <button type="button"
+                    data-target="halaman-dashboard"
+                    aria-current="page">
+                    Dashboard
+                </button>
+            </li>
+
+            <li>
+                <button type="button"
+                    data-target="halaman-belanja">
+                    Laporan Belanja Persediaan
+                </button>
+            </li>
+
+            <li>
+                <button type="button"
+                    data-target="halaman-kartu">
+                    Rekapitulasi Kartu Persediaan
+                </button>
+            </li>
+
+            <li>
+                <button type="button"
+                    data-target="halaman-jenis">
+                    Rekapitulasi Jenis Barang
+                </button>
+            </li>
+
+            <li>
+                <button type="button"
+                    data-target="halaman-triwulan">
+                    Laporan Triwulan
+                </button>
+            </li>
+
+            <li>
+                <button type="button"
+                    data-target="halaman-semester">
+                    Laporan Semester
+                </button>
+            </li>
+
+            <li>
+                <button type="button"
+                    data-target="halaman-tahunan">
+                    Laporan Tahunan
+                </button>
+            </li>
+
+            <li>
+                <button type="button"
+                    data-target="halaman-pengaturan">
+                    Pengaturan
+                </button>
+            </li>
+            <li>
+                <button type="button"
+                    data-target="halaman-cadangan">
+                    Cadangan Data
+                </button>
+            </li>
+
+            <!-- MENU MASTER DATA -->
+
+            <li class="menu-master-data">
+                <button type="button"
+                    data-target="halaman-master-data">
+                    Master Data
+                </button>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <div class="konten">
+
+        <!-- =================================
+             HALAMAN DASHBOARD
+             ================================= -->
+
+        <section class="halaman halaman-aktif" id="halaman-dashboard">
+            <h2>Dashboard</h2>
+            <p>Ini aplikasi <strong>versi 2 (uji coba)</strong>. Aplikasi lama tetap berjalan di alamatnya sendiri.</p>
+            <ul>
+                <li>Barang di Master NUSP: <strong id="ringkas-master">-</strong></li>
+                <li>Transaksi Belanja dari aplikasi lama: <strong id="ringkas-belanja-lama">-</strong></li>
+            </ul>
+        </section>
+
+        <section class="halaman" id="halaman-belanja" hidden>
+            <h2>Laporan Belanja Persediaan</h2>
+            <div class="halaman-placeholder"><p>Halaman ini sedang disiapkan pada versi 2.</p></div>
+        </section>
+
+        <section class="halaman" id="halaman-kartu" hidden>
+            <h2>Rekapitulasi Kartu Persediaan</h2>
+            <div class="halaman-placeholder"><p>Halaman ini sedang disiapkan pada versi 2.</p></div>
+        </section>
+
+        <section class="halaman" id="halaman-jenis" hidden>
+            <h2>Rekapitulasi Jenis Barang</h2>
+            <div class="halaman-placeholder"><p>Halaman ini sedang disiapkan pada versi 2.</p></div>
+        </section>
+
+        <section class="halaman" id="halaman-triwulan" hidden>
+            <h2>Laporan Triwulan</h2>
+            <div class="halaman-placeholder"><p>Halaman ini sedang disiapkan pada versi 2.</p></div>
+        </section>
+
+        <section class="halaman" id="halaman-semester" hidden>
+            <h2>Laporan Semester</h2>
+            <div class="halaman-placeholder"><p>Halaman ini sedang disiapkan pada versi 2.</p></div>
+        </section>
+
+        <section class="halaman" id="halaman-tahunan" hidden>
+            <h2>Laporan Tahunan</h2>
+            <div class="halaman-placeholder"><p>Halaman ini sedang disiapkan pada versi 2.</p></div>
+        </section>
+
+        <section class="halaman" id="halaman-pengaturan" hidden>
+            <h2>Pengaturan</h2>
+            <div class="halaman-placeholder"><p>Halaman ini sedang disiapkan pada versi 2.</p></div>
+        </section>
+
+        <section class="halaman" id="halaman-cadangan" hidden>
+            <h2>Cadangan Data</h2>
+            <p>Unduh cadangan secara berkala. File cadangan memuat seluruh data aplikasi (lama dan baru) yang tersimpan di browser ini.</p>
+            <p id="cadangan-ringkas"></p>
+            <p><button type="button" id="tombol-unduh-cadangan">Unduh Cadangan</button></p>
+            <p><label for="berkas-pulihkan">Pulihkan dari file cadangan (.json)</label><br>
+               <input type="file" id="berkas-pulihkan" accept=".json,application/json"></p>
+            <p id="cadangan-status" role="status"></p>
+        </section>
+
+        <section class="halaman"
+            id="halaman-master-data"
+            hidden>
+
+            <h2>Master Data Persediaan</h2>
+
+            <p class="deskripsi-master-data">
+
+                Pengelolaan referensi utama
+                administrasi persediaan barang.
+
+            </p>
+
+            <div id="master-nusp">
+
+                <div class="master-nusp-header">
+
+                    <div>
+
+                        <h3>Master NUSP</h3>
+
+                        <p>
+
+                            Referensi kode NUSP,
+                            nama barang, jenis barang,
+                            dan satuan persediaan.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="nusp-statistik-grid">
+
+                    <div class="nusp-kartu">
+
+                        <span>TOTAL MASTER BARANG</span>
+
+                        <strong id="nusp-total-barang">0</strong>
+
+                    </div>
+
+                    <div class="nusp-kartu">
+
+                        <span>TOTAL JENIS BARANG</span>
+
+                        <strong id="nusp-total-jenis">0</strong>
+
+                    </div>
+
+                    <div class="nusp-kartu">
+
+                        <span>TOTAL SATUAN BARANG</span>
+
+                        <strong id="nusp-total-satuan">0</strong>
+
+                    </div>
+
+                </div>
+
+                <div class="nusp-panel"
+                    id="panel-daftar-master-nusp">
+
+                    <h3>Daftar Master NUSP</h3>
+
+                    <p>
+
+                        Referensi utama nama barang,
+                        kode rekening, dan satuan
+                        persediaan.
+
+                    </p>
+
+                    <input type="search"
+                        id="cari-master-nusp"
+                        aria-label="Cari Master NUSP"
+                        placeholder="Cari kode NUSP atau nama barang..."
+                        disabled>
+
+                    <div class="nusp-tabel-scroll">
+
+                        <table class="nusp-tabel">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>No.</th>
+                                    <th>Kode NUSP</th>
+                                    <th>Nama</th>
+                                    <th>Nama Barang</th>
+                                    <th>Satuan</th>
+                                    <th>Kode Kelompok</th>
+                                    <th>Jenis Barang</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="daftar-master-nusp">
+
+                                <tr>
+
+                                    <td colspan="7"
+                                        class="nusp-data-kosong">
+
+                                        Belum tersedia data Master NUSP.
+                                        Silakan import file Excel
+                                        pada bagian bawah halaman.
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+                <div class="nusp-panel"
+                    id="panel-import-master-nusp">
+
+                    <h3>Import Master NUSP</h3>
+
+                    <p>
+
+                        Pengelolaan dan pembaruan
+                        file referensi
+                        NUSP 2023 FINAL SALATIGA.
+
+                    </p>
+
+                    <div class="nusp-area-import">
+
+                        <svg class="nusp-ikon-excel"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true">
+
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16
+                                a2 2 0 0 0 2 2h12
+                                a2 2 0 0 0 2-2V8z"/>
+
+                            <path d="M14 2v6h6"/>
+
+                            <path d="M8 12h8M8 16h8M12 12v8"/>
+
+                        </svg>
+
+                        <strong>
+
+                            NUSP 2023 FINAL SALATIGA
+
+                        </strong>
+
+                        <p>
+
+                            Format file Excel (.xlsx, .xlsm)
+
+                        </p>
+
+                        <input type="file"
+                            id="file-master-nusp"
+                            accept=".xlsx,.xlsm"
+                            hidden
+                            disabled>
+
+                        <button type="button"
+                            id="tombol-import-nusp"
+                            class="nusp-tombol-import"
+                            disabled>
+
+                            Import Excel
+
+                        </button>
+
+                        <p>
+
+                            Gunakan fitur ini untuk mengimpor
+                            atau memperbarui referensi Master NUSP
+                            dari perangkat Anda.
+
+                        </p>
+
+                    </div>
+
+                    <div id="status-master-nusp"
+                        role="status">
+
+                        Belum ada master barang
+                        yang diimpor.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+    <!-- PENUTUP KONTEN -->
+
+</div>
+<!-- PENUTUP LAYOUT -->
+
+
+<!-- =====================================
+     FOOTER APLIKASI
+     ===================================== -->
+
+<hr>
+
+<p>Proyek Pembelajaran GitHub 2026</p>
+
+
+<!-- =====================================
+     UI.09C.3
+     CUSTOM CONFIRMATION DIALOG
+     ===================================== -->
+
+
+
+
+<!-- =====================================
+     PEMANGGILAN JAVASCRIPT
+     ===================================== -->
+
+<!-- 01. JAVASCRIPT UTAMA -->
+
+<!-- 02. PENGATURAN APLIKASI -->
+
+<!-- 03. LIBRARY PEMBACA EXCEL -->
+
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+
+
+<!-- 04. MASTER NUSP -->
+
+<script src="master-nusp.js?v=9"></script>
+<script src="app.js?v=1"></script>
+<script src="cadangan.js?v=1"></script>
+
+
+<!-- 05. NORMALISASI MASTER SATUAN -->
+
+<!-- 06. INTEGRASI PENCARIAN MASTER NUSP -->
+
+<!-- 07. KODE NUSP DAN SATUAN OTOMATIS -->
+
+<!-- 08. TAMPILAN IDENTITAS NUSP -->
+
+<!-- 09. FILTER TRANSAKSI MASTER NUSP -->
+
+<!-- 10. REKAPITULASI JENIS BARANG -->
+
+<!-- 11. INPUT KARTU PERSEDIAAN -->
+
+</body>
+</html>
